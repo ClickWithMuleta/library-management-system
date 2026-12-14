@@ -1,5 +1,5 @@
 
-# 📚 Library Management System
+# 📚 Library Management System | 360Ground Technical Challenge
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Frappe](https://img.shields.io/badge/Frappe-0089FF?style=flat-square&logo=frappe&logoColor=white)](https://frappeframework.com/)
@@ -9,7 +9,7 @@
 [![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/)
 [![REST API](https://img.shields.io/badge/REST%20API-02569B?style=flat-square&logo=fastapi&logoColor=white)](https://restfulapi.net/)
 
-A web-based **Library Management System** built with the [Frappe Framework](https://frappeframework.com/) as a technical challenge assigned by 360Ground Software Company. The system is designed to simplify library operations through efficient book management, membership management, loan tracking, and custom REST API integration.
+A web-based Library Management System built with the Frappe Framework as a technical challenge assigned by 360Ground Software Company. Features include book management, membership management, loan tracking, and custom REST API integration.
 
 The application provides an intuitive user interface that enables administrators to manage library resources and monitor book availability efficiently.
 
