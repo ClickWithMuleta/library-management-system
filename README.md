@@ -1,5 +1,5 @@
 
-# 📚 Library Management System | 360Ground Technical Challenge
+# 📚 Library Management System | 360Ground Challenge
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Frappe](https://img.shields.io/badge/Frappe-0089FF?style=flat-square&logo=frappe&logoColor=white)](https://frappeframework.com/)
